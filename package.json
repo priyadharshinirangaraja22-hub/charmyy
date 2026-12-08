@@ -1,0 +1,39 @@
+{
+  "name": "charmyy",
+  "version": "1.0.0",
+  "description": "CHARMY - Interactive 3D Desktop Companion for Windows 11",
+  "main": "electron/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "concurrently -k \"vite\" \"wait-on tcp:5173 && electron .\"",
+    "dev:web": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "desktop-companion",
+    "charmy",
+    "electron",
+    "threejs",
+    "react",
+    "virtual-pet"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "canvas-confetti": "^1.9.4",
+    "framer-motion": "^12.4.7",
+    "lucide-react": "^1.16.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.174.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "electron": "^35.0.0",
+    "semver": "^7.7.1",
+    "vite": "^6.2.0",
+    "wait-on": "^8.0.2"
+  }
+}
